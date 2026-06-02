@@ -1,0 +1,23 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: rh-developer-hub/test0000
+    backstage.io/source-template: template:default/ansible-playbook-aap-template
+  description: just a playbook
+  links:
+    - icon: dashboard
+      title: Open Ansible project in Ansible Automation Platform
+      url: https://aap-aap.apps.sno.int.apac-tech-lab.net
+    - icon: web
+      title: Open Ansible project in OpenShift Dev Spaces
+      url: https://devspaces.apps.sno.int.apac-tech-lab.net/#https://github.com/rh-developer-hub/test0000
+  name: test0000
+  tags:
+    - ansible
+    - playbook
+spec:
+  lifecycle: production
+  owner: group:default/default
+  type: playbook-project
